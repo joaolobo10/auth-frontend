@@ -1,0 +1,28 @@
+<main>
+    <section class="form-section">
+        <img src="/svg/logo.svg" alt="Logo MoveIt"/>
+        <h2>{{ title }}</h2>
+        <ng-content>
+            
+        </ng-content>
+        <div class="btn-wrapper">
+            <button 
+            class="cursor-pointer bg-[#7001FD] text-white shadow-xl/15" 
+            (click)="submit()"
+            [disabled]="disablePrimaryBtn"
+            >
+            {{ primaryBtnText }}
+        </button>
+            <div class="divider">
+                <div></div>
+                <span>or</span>
+                <div></div>
+            </div>
+            <button class="cursor-pointer border-[#7001FD] border-2 text-[#7001FD]" (click)="navigate()"> {{ secondaryBtnText }}</button>
+            </div>
+    </section>
+    <section class="main-section">
+        <h1 class="font-bold bg-primary text-2xl">You Should, MoveIt!</h1>
+        <img src="main-illustration.svg" alt="" />
+    </section>
+</main>

@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@import 'ngx-toastr/toastr';
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+html, body{
+    height: 100%;
+}
+
+@theme {
+    --roxo: #7001FD;
+    --texto: #555555;
+    --roxo-secundario: #1E2772;
+    --cinza-fundo: #EEEEEE;
+}
